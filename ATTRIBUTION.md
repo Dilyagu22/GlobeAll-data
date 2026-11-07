@@ -1,11 +1,11 @@
 # Attribution
 
-Built 2026-11-01T11:34:10Z from 8,714 cameras.
+Built 2026-11-07T11:21:37Z from 8,718 cameras.
 
 | source | rows | attribution | permission basis | commercial | terms |
 |---|---|---|---|---|---|
 | austin | 887 | City of Austin, Texas - data.austintexas.gov | public-domain | yes | https://data.austintexas.gov/Transportation-and-Mobility/Traffic-Cameras/b4k4-adkb |
-| caltrans | 3,612 | Caltrans | public-domain | yes | https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm |
+| caltrans | 3,616 | Caltrans | public-domain | yes | https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm |
 | digitraffic | 2,287 | Source: Fintraffic / digitraffic.fi, license CC 4.0 BY | named-open-licence | yes | https://www.digitraffic.fi/en/terms-of-service/ |
 | drivebc | 1,038 | DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia. | named-open-licence | yes | https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc |
 | tfl | 890 | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019 | named-open-licence | yes | https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service |

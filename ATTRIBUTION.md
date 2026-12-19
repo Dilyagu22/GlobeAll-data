@@ -1,14 +1,14 @@
 # Attribution
 
-Built 2026-11-07T11:21:37Z from 8,718 cameras.
+Built 2026-12-19T04:17:20Z from 8,768 cameras.
 
 | source | rows | attribution | permission basis | commercial | terms |
 |---|---|---|---|---|---|
-| austin | 887 | City of Austin, Texas - data.austintexas.gov | public-domain | yes | https://data.austintexas.gov/Transportation-and-Mobility/Traffic-Cameras/b4k4-adkb |
-| caltrans | 3,616 | Caltrans | public-domain | yes | https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm |
-| digitraffic | 2,287 | Source: Fintraffic / digitraffic.fi, license CC 4.0 BY | named-open-licence | yes | https://www.digitraffic.fi/en/terms-of-service/ |
-| drivebc | 1,038 | DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia. | named-open-licence | yes | https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc |
-| tfl | 890 | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019 | named-open-licence | yes | https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service |
+| austin | 890 | City of Austin, Texas - data.austintexas.gov | public-domain | yes | https://data.austintexas.gov/Transportation-and-Mobility/Traffic-Cameras/b4k4-adkb |
+| caltrans | 3,647 | Caltrans | public-domain | yes | https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm |
+| digitraffic | 2,297 | Source: Fintraffic / digitraffic.fi, license CC 4.0 BY | named-open-licence | yes | https://www.digitraffic.fi/en/terms-of-service/ |
+| drivebc | 1,045 | DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia. This camera is located in a remote area and relies on solar power. As a result, transmission delays may occur. Thank you for your understanding. | named-open-licence | yes | https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc |
+| tfl | 889 | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019 | named-open-licence | yes | https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service |
 
 ## Notices
 

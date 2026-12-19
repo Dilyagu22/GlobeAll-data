@@ -1,16 +1,16 @@
 {
-  "built": "2026-11-07T11:21:37Z",
-  "rows": 8718,
+  "built": "2026-12-19T04:17:20Z",
+  "rows": 8768,
   "gate": 0.64,
   "style": "counted",
   "scorer": "peer-standing",
   "scorer_decision": "0052",
-  "written": 2248,
+  "written": 1735,
   "suppressed": 1,
-  "removed_at_source": 5,
+  "removed_at_source": 22,
   "removal_detection": "measured",
   "not_scorable": {
-    "drivebc": 1038
+    "drivebc": 1045
   },
   "not_scorable_reason": {
     "drivebc": "no cached gazetteer for Canada"

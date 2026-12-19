@@ -2,10 +2,10 @@
 
 Generated data only. No source code lives here.
 
-- **Built** 2026-11-07T11:21:37Z
-- **Cameras** 8,718 from 5 public agencies
-- **With a written description** 2,248 (26%)
-- **Not yet scorable** 1,038 — no cached gazetteer for Canada
+- **Built** 2026-12-19T04:17:20Z
+- **Cameras** 8,768 from 5 public agencies
+- **With a written description** 1,735 (20%)
+- **Not yet scorable** 1,045 — no cached gazetteer for Canada
 
 ## Files
 
@@ -18,9 +18,9 @@ Generated data only. No source code lives here.
 ## What a description looks like
 
 - **US-101 : S of SR 271 - Looking South (C030)** — Bear Pen Creek, on the right — two rivers in view.
-- **US-101 : South Of SR-36 - Looking North (C013)** — Barber Creek, on the left, a way off, Rohnerville Airport beyond.
-- **US-101 : South Of SR-36 - Looking South (C013)** — Barber Creek, on the left, a way off, Rohnerville Airport beyond.
 - **US-101 : Eureka / 5th & R Street - Looking North (C034)** — Daby Island, dead ahead — two islands in view.
+- **US-101 : South Of SR-299 - Looking North (C004)** — Janes Creek, right ahead, Korblex beyond.
+- **US-101 : South Of US-199 - Looking South (C014)** — KPOD-FM (Crescent North), on the right, a way off, Elk Valley beyond.
 
 Descriptions are computed from camera position and bearing against a public
 gazetteer, then written from those computed facts. Nothing is derived from the

@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-19T10:16:00Z",
+  "built": "2026-12-20T10:22:40Z",
   "rows": 8768,
   "gate": 0.64,
   "style": "counted",
   "scorer": "peer-standing",
   "scorer_decision": "0052",
-  "written": 1735,
+  "written": 1734,
   "suppressed": 1,
   "removed_at_source": 22,
   "removal_detection": "measured",

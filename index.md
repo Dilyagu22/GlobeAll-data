@@ -2,7 +2,7 @@
 
 Generated data only. No source code lives here.
 
-- **Built** 2026-12-20T10:22:40Z
+- **Built** 2026-12-21T12:02:39Z
 - **Cameras** 8,768 from 5 public agencies
 - **With a written description** 1,734 (20%)
 - **Not yet scorable** 1,045 — no cached gazetteer for Canada

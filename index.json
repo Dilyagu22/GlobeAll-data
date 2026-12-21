@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-20T10:22:40Z",
+  "built": "2026-12-21T12:02:39Z",
   "rows": 8768,
   "gate": 0.64,
   "style": "counted",
@@ -7,7 +7,7 @@
   "scorer_decision": "0052",
   "written": 1734,
   "suppressed": 1,
-  "removed_at_source": 22,
+  "removed_at_source": 24,
   "removal_detection": "measured",
   "not_scorable": {
     "drivebc": 1045

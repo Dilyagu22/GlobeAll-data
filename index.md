@@ -2,9 +2,9 @@
 
 Generated data only. No source code lives here.
 
-- **Built** 2026-12-24T11:38:57Z
-- **Cameras** 8,769 from 5 public agencies
-- **With a written description** 1,735 (20%)
+- **Built** 2026-12-24T12:56:05Z
+- **Cameras** 9,784 from 6 public agencies
+- **With a written description** 1,943 (20%)
 - **Not yet scorable** 1,045 — no cached gazetteer for Canada
 
 ## Files
@@ -34,6 +34,15 @@ cameras point at unremarkable road.
 
 Every row carries the licence it is published under, the terms URL, and the exact
 credit string its operator asks for. See `ATTRIBUTION.md`.
+
+Each source's credit:
+
+- **austin**: City of Austin, Texas - data.austintexas.gov
+- **caltrans**: Caltrans
+- **digitraffic**: Source: Fintraffic / digitraffic.fi, license CC 4.0 BY
+- **drivebc**: DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia.
+- **hk_td**: Source: Transport Department, Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region owns the intellectual property rights in the data.
+- **tfl**: Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019
 
 ## Why this repository is public
 

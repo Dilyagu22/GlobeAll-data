@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-24T11:38:57Z",
-  "rows": 8769,
+  "built": "2026-12-24T12:56:05Z",
+  "rows": 9784,
   "gate": 0.64,
   "style": "counted",
   "scorer": "peer-standing",
   "scorer_decision": "0052",
-  "written": 1735,
+  "written": 1943,
   "suppressed": 1,
   "removed_at_source": 24,
   "removal_detection": "measured",
@@ -20,7 +20,16 @@
     "caltrans",
     "digitraffic",
     "drivebc",
+    "hk_td",
     "tfl"
   ],
-  "note": "Summary only. The full catalogue is catalogue.json in this repository. Generated data, no source code — decision 0057."
+  "note": "Summary only. The full catalogue is catalogue.json in this repository. Generated data, no source code — decision 0057.",
+  "credits": {
+    "austin": "City of Austin, Texas - data.austintexas.gov",
+    "caltrans": "Caltrans",
+    "digitraffic": "Source: Fintraffic / digitraffic.fi, license CC 4.0 BY",
+    "drivebc": "DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia.",
+    "hk_td": "Source: Transport Department, Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region owns the intellectual property rights in the data.",
+    "tfl": "Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019"
+  }
 }

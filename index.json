@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-25T11:48:11Z",
-  "rows": 9784,
+  "built": "2026-12-27T05:54:47Z",
+  "rows": 12720,
   "gate": 0.64,
   "style": "counted",
   "scorer": "peer-standing",
   "scorer_decision": "0052",
-  "written": 1943,
+  "written": 2520,
   "suppressed": 1,
   "removed_at_source": 21,
   "removal_detection": "measured",
@@ -13,23 +13,58 @@
     "drivebc": 1045
   },
   "not_scorable_reason": {
-    "drivebc": "no cached gazetteer for Canada"
+    "drivebc": "British Columbia's cameras have no descriptions yet"
+  },
+  "refresh_basis": {
+    "austin": "published",
+    "caltrans": "published",
+    "digitraffic": "published",
+    "drivebc": "published",
+    "grandlyon_criter": "published",
+    "hk_td": "published",
+    "iowadot": "measured",
+    "kytc": "published",
+    "tarktee": "measured",
+    "tfl": "measured",
+    "toronto": "measured",
+    "vegvesen": "published"
   },
   "sources": [
     "austin",
     "caltrans",
     "digitraffic",
     "drivebc",
+    "grandlyon_criter",
     "hk_td",
-    "tfl"
+    "iowadot",
+    "kytc",
+    "tarktee",
+    "tfl",
+    "toronto",
+    "vegvesen"
   ],
+  "newest_picture": {
+    "tarktee": {
+      "ask": "https://tarktee.ee/tarktee/rest/services/tram/road_cameras/MapServer/0/query?where=image_path%20LIKE%20%27{camera}%2F%25%27&outFields=image_time,image_path&returnGeometry=false&f=json",
+      "path": "features.0.attributes.image_path",
+      "taken_ms": "features.0.attributes.image_time",
+      "starts_with": "{camera}/",
+      "picture": "https://tarktee.ee/images/{path}"
+    }
+  },
   "note": "Summary only. The full catalogue is catalogue.json in this repository. Generated data, no source code — decision 0057.",
   "credits": {
     "austin": "City of Austin, Texas - data.austintexas.gov",
     "caltrans": "Caltrans",
     "digitraffic": "Source: Fintraffic / digitraffic.fi, license CC 4.0 BY",
     "drivebc": "DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia.",
+    "grandlyon_criter": "Métropole de Lyon, Caméras Web Criter (data.grandlyon.com), Licence Ouverte 2.0",
     "hk_td": "Source: Transport Department, Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region owns the intellectual property rights in the data.",
-    "tfl": "Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019"
+    "iowadot": "Iowa Department of Transportation",
+    "kytc": "Kentucky Transportation Cabinet",
+    "tarktee": "Source: Estonian Transport Administration (Transpordiamet), Tark Tee / Smart Road, tarktee.ee, license CC BY 4.0",
+    "tfl": "Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019",
+    "toronto": "City of Toronto — Contains information licensed under the Open Government Licence – Toronto.",
+    "vegvesen": "Made with data from The Norwegian Public Roads Administration. Norwegian Licence for Open Government Data (NLOD) 2.0, https://data.norge.no/nlod/en/2.0"
   }
 }

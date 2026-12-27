@@ -2,10 +2,10 @@
 
 Generated data only. No source code lives here.
 
-- **Built** 2026-12-25T11:48:11Z
-- **Cameras** 9,784 from 6 public agencies
-- **With a written description** 1,943 (20%)
-- **Not yet scorable** 1,045 — no cached gazetteer for Canada
+- **Built** 2026-12-27T05:54:47Z
+- **Cameras** 12,720 from 12 public agencies
+- **With a written description** 2,520 (20%)
+- **Not yet scorable** 1,045 — British Columbia's cameras have no descriptions yet
 
 ## Files
 
@@ -41,8 +41,14 @@ Each source's credit:
 - **caltrans**: Caltrans
 - **digitraffic**: Source: Fintraffic / digitraffic.fi, license CC 4.0 BY
 - **drivebc**: DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia.
+- **grandlyon_criter**: Métropole de Lyon, Caméras Web Criter (data.grandlyon.com), Licence Ouverte 2.0
 - **hk_td**: Source: Transport Department, Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region owns the intellectual property rights in the data.
+- **iowadot**: Iowa Department of Transportation
+- **kytc**: Kentucky Transportation Cabinet
+- **tarktee**: Source: Estonian Transport Administration (Transpordiamet), Tark Tee / Smart Road, tarktee.ee, license CC BY 4.0
 - **tfl**: Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019
+- **toronto**: City of Toronto — Contains information licensed under the Open Government Licence – Toronto.
+- **vegvesen**: Made with data from The Norwegian Public Roads Administration. Norwegian Licence for Open Government Data (NLOD) 2.0, https://data.norge.no/nlod/en/2.0
 
 ## Why this repository is public
 

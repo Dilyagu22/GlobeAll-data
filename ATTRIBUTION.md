@@ -1,13 +1,13 @@
 # Attribution
 
-Built 2026-12-27T05:54:47Z from 12,720 cameras.
+Built 2026-12-27T11:22:40Z from 12,720 cameras.
 
 | source | rows | attribution | permission basis | commercial | terms |
 |---|---|---|---|---|---|
 | austin | 890 | City of Austin, Texas - data.austintexas.gov | public-domain | yes | https://data.austintexas.gov/Transportation-and-Mobility/Traffic-Cameras/b4k4-adkb |
 | caltrans | 3,646 | Caltrans | public-domain | yes | https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm |
 | digitraffic | 2,297 | Source: Fintraffic / digitraffic.fi, license CC 4.0 BY | named-open-licence | yes | https://www.digitraffic.fi/en/terms-of-service/ |
-| drivebc | 1,045 | DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia. Camera temporarily relocated 1.7 km north of Finlayson Arm Road entrance to Goldstream Park | named-open-licence | yes | https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc |
+| drivebc | 1,045 | DriveBC.ca — Contains information licensed under the Open Government Licence – British Columbia. | named-open-licence | yes | https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc |
 | grandlyon_criter | 15 | Métropole de Lyon, Caméras Web Criter (data.grandlyon.com), Licence Ouverte 2.0 | named-open-licence | yes | https://data.grandlyon.com/portail/fr/jeux-de-donnees/cameras-web-criter-metropole-lyon/info |
 | hk_td | 1,015 | Source: Transport Department, Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region owns the intellectual property rights in the data. | written-permission | yes | https://data.gov.hk/en/terms-and-conditions |
 | iowadot | 1,232 | Iowa Department of Transportation | public-domain | yes | https://iowadot.gov/policies-statements/terms-use#use-of-geographic-information-systems-gis-data |

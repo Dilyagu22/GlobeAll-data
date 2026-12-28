@@ -1,6 +1,6 @@
 # Attribution
 
-Built 2026-12-27T11:22:40Z from 12,720 cameras.
+Built 2026-12-28T13:13:51Z from 12,720 cameras.
 
 | source | rows | attribution | permission basis | commercial | terms |
 |---|---|---|---|---|---|

@@ -2,9 +2,9 @@
 
 Generated data only. No source code lives here.
 
-- **Built** 2026-12-27T11:22:40Z
+- **Built** 2026-12-28T13:13:51Z
 - **Cameras** 12,720 from 12 public agencies
-- **With a written description** 2,520 (20%)
+- **With a written description** 2,519 (20%)
 - **Not yet scorable** 1,045 — British Columbia's cameras have no descriptions yet
 
 ## Files

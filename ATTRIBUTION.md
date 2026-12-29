@@ -1,6 +1,6 @@
 # Attribution
 
-Built 2026-12-28T13:13:51Z from 12,720 cameras.
+Built 2026-12-29T12:40:08Z from 12,721 cameras.
 
 | source | rows | attribution | permission basis | commercial | terms |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Built 2026-12-28T13:13:51Z from 12,720 cameras.
 | tarktee | 180 | Source: Estonian Transport Administration (Transpordiamet), Tark Tee / Smart Road, tarktee.ee, license CC BY 4.0 | named-open-licence | yes | https://andmed.eesti.ee/datasets/teekaamerate-pildid |
 | tfl | 889 | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019 | named-open-licence | yes | https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service |
 | toronto | 336 | City of Toronto — Contains information licensed under the Open Government Licence – Toronto. | named-open-licence | yes | https://open.toronto.ca/open-data-licence/ |
-| vegvesen | 928 | Made with data from The Norwegian Public Roads Administration. Norwegian Licence for Open Government Data (NLOD) 2.0, https://data.norge.no/nlod/en/2.0 | named-open-licence | yes | https://dataut.vegvesen.no/en/dataset/webkamera |
+| vegvesen | 929 | Made with data from The Norwegian Public Roads Administration. Norwegian Licence for Open Government Data (NLOD) 2.0, https://data.norge.no/nlod/en/2.0 | named-open-licence | yes | https://dataut.vegvesen.no/en/dataset/webkamera |
 
 ## Notices
 

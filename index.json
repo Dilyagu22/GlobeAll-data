@@ -1,13 +1,13 @@
 {
-  "built": "2026-12-29T12:40:08Z",
-  "rows": 12721,
+  "built": "2026-12-30T12:03:01Z",
+  "rows": 12722,
   "gate": 0.64,
   "style": "counted",
   "scorer": "peer-standing",
   "scorer_decision": "0052",
-  "written": 2518,
+  "written": 2520,
   "suppressed": 1,
-  "removed_at_source": 28,
+  "removed_at_source": 27,
   "removal_detection": "measured",
   "not_scorable": {
     "drivebc": 1045
